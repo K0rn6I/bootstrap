@@ -3,67 +3,58 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Descoperă accesorii atent alese pentru biroul și spațiul tău de gaming.">
+    <meta name="description" content="Haine de zi cu zi, cu croieli simple și materiale confortabile.">
     <meta name="theme-color" content="#10120f">
-    <title>Nord — Accesorii pentru setup-ul tău</title>
+    <title>NORD — Haine pentru fiecare zi</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <main class="page-shell">
-        <header class="site-header">
-            <a class="brand" href="#top" aria-label="Nord, pagina principală"><span class="brand-mark">N</span>NORD<span class="brand-dot">.</span></a>
-            <p class="header-note">ECHIPAMENT PENTRU ZIUA TA</p>
-            <a class="header-link" href="#produse">Colecția <span aria-hidden="true">↘</span></a>
+    <main class="store container-xl">
+        <header class="topbar d-flex align-items-center justify-content-between">
+            <a class="logo" href="#sus">NORD<span>.</span></a>
+            <nav aria-label="Navigare principală"><a href="#poveste">Despre noi</a><a href="#colectie">Colecție</a></nav>
+            <a class="bag" href="#colectie">COȘ <span>03</span></a>
         </header>
 
-        <section class="intro" id="top" aria-labelledby="page-title">
-            <p class="eyebrow"><span class="status-dot"></span> COLECȚIA 2026 <span class="eyebrow-line"></span> 03 OBIECTE</p>
-            <h1 id="page-title">Un setup bun<br>începe cu <span>detaliile.</span></h1>
-            <div class="intro-bottom">
-                <p>Accesorii simple, alese pentru concentrare, confort și un birou care te inspiră.</p>
-                <a class="text-link" href="#produse">Descoperă selecția <span aria-hidden="true">↓</span></a>
+        <section class="hero row align-items-center" id="sus">
+            <div class="hero-copy col-lg-6">
+                <p class="kicker"><span></span> COLECȚIA DE TOAMNĂ · 2026</p>
+                <h1>Haine simple.<br><em>Zile fără grabă.</em></h1>
+                <p class="hero-note">Piese confortabile, ușor de purtat și ușor de combinat. Gândite pentru ritmul tău.</p>
+                <a class="hero-cta" href="#colectie">VEZI COLECȚIA <span>↘</span></a>
+            </div>
+            <div class="hero-art col-lg-6" role="img" aria-label="Ilustrație cu două piese vestimentare în culori naturale">
+                <span class="hero-label">N° 04 — ÎN FIECARE ZI</span>
+                <svg class="hero-shirt" viewBox="0 0 280 310" aria-hidden="true"><path d="m82 50 39-18h38l39 18 51 39-35 48-27-20v155H69V117l-27 20L7 89l51-39 24 21Z"/><path class="shirt-detail" d="M121 32c2 22 8 33 19 33s17-11 19-33M69 117v155m118-155v155"/></svg>
+                <svg class="hero-pants" viewBox="0 0 220 300" aria-hidden="true"><path d="M43 24h134l-9 99-12 148h-46l-9-126-9 126H46L34 123l9-99Z"/><path class="pants-detail" d="M43 24c38 12 96 12 134 0M101 28v117m9-117v117"/></svg>
+                <span class="hero-stamp">MADE FOR<br>REAL LIFE</span>
             </div>
         </section>
 
-        <section class="catalog" id="produse" aria-label="Selecția de produse">
-            <article class="product-card">
-                <div class="product-art art-headphones" role="img" aria-label="Ilustrație abstractă a unei perechi de căști">
-                    <span class="art-index">01 / AUDIO</span>
-                    <svg class="headphones" viewBox="0 0 240 220" aria-hidden="true"><path d="M44 119V98a76 76 0 0 1 152 0v21"/><rect x="31" y="111" width="43" height="75" rx="18"/><rect x="166" y="111" width="43" height="75" rx="18"/><path class="accent-stroke" d="M74 167c14 22 31 31 54 31"/></svg>
-                    <span class="product-tag">PREFERATE</span>
-                </div>
-                <div class="product-info">
-                    <div><p class="product-type">AUDIO · FĂRĂ FIR</p><h2>Căști wireless</h2><p class="product-description">Sunet clar. Confort de dimineață până seara.</p></div>
-                    <div class="product-bottom"><p class="price">499 <span>lei</span></p><button type="button" aria-label="Alege căștile wireless">Alege <span aria-hidden="true">↗</span></button></div>
-                </div>
-            </article>
-
-            <article class="product-card">
-                <div class="product-art art-mouse" role="img" aria-label="Ilustrație abstractă a unui mouse wireless">
-                    <span class="art-index">02 / CONTROL</span>
-                    <svg class="mouse" viewBox="0 0 240 220" aria-hidden="true"><path d="M120 38c-38 0-65 30-65 71v31c0 39 26 63 65 63s65-24 65-63v-31c0-41-27-71-65-71Z"/><path d="M120 40v66m-65 8h130"/><path class="accent-stroke" d="M120 69v24"/></svg>
-                    <span class="art-orbit"></span>
-                </div>
-                <div class="product-info">
-                    <div><p class="product-type">BIROU · PRECIZIE</p><h2>Mouse wireless</h2><p class="product-description">Formă comodă și control precis, fără cabluri.</p></div>
-                    <div class="product-bottom"><p class="price">249 <span>lei</span></p><button type="button" aria-label="Alege mouse-ul wireless">Alege <span aria-hidden="true">↗</span></button></div>
-                </div>
-            </article>
-
-            <article class="product-card">
-                <div class="product-art art-keyboard" role="img" aria-label="Ilustrație abstractă a unei tastaturi mecanice">
-                    <span class="art-index">03 / TASTARE</span>
-                    <svg class="keyboard" viewBox="0 0 260 220" aria-hidden="true"><path d="m47 72 147-19 25 92-148 23-24-96Z"/><path d="m67 91 22-3m8 1 22-3m8 1 22-3m8 1 22-3m-91 20 22-3m8 1 22-3m8 1 22-3m8 1 22-3m-91 20 22-3m8 1 22-3m8 1 22-3m8 1 22-3m-93 21 77-11"/><path class="accent-stroke" d="m93 138 76-11"/></svg>
-                    <span class="product-tag">NOU</span>
-                </div>
-                <div class="product-info">
-                    <div><p class="product-type">BIROU · MECANICĂ</p><h2>Tastatură mecanică</h2><p class="product-description">Taste receptive și iluminare pentru seri lungi.</p></div>
-                    <div class="product-bottom"><p class="price">699 <span>lei</span></p><button type="button" aria-label="Alege tastatura mecanică">Alege <span aria-hidden="true">↗</span></button></div>
-                </div>
-            </article>
+        <section class="collection" id="colectie" aria-labelledby="collection-title">
+            <div class="section-head"><div><p class="kicker">ALESE PENTRU TINE</p><h2 id="collection-title">Piese de bază</h2></div><p>01 — 03 / NOUA SELECȚIE</p></div>
+            <div class="items row g-4">
+                <article class="item col-md-4">
+                    <div class="item-image tee" role="img" aria-label="Ilustrație tricou crem"><span class="item-number">01</span><svg viewBox="0 0 240 220" aria-hidden="true"><path d="m72 44 28-15h40l28 15 40 30-27 37-21-15v105H80V96l-21 15-27-37 40-30Z"/><path class="garment-detail" d="M100 29c2 17 8 26 20 26s18-9 20-26"/></svg><span class="color-chip">CREM</span></div>
+                    <div class="item-meta"><div><p>JERSEU DE BUMBAC</p><h3>Tricou relaxat</h3></div><span>129 lei</span></div>
+                    <button class="add" type="button" aria-label="Adaugă Tricou relaxat în coș">Adaugă în coș <span>+</span></button>
+                </article>
+                <article class="item col-md-4">
+                    <div class="item-image jacket" role="img" aria-label="Ilustrație jachetă oliv"><span class="item-number">02</span><svg viewBox="0 0 240 220" aria-hidden="true"><path d="m79 38 28-12h26l28 12 40 26-23 39-21-14v112H83V89l-21 14-23-39 40-26Z"/><path class="garment-detail" d="m107 26 13 22 13-22m-13 22v153m-26-94h22m18 0h22m-22 0 8 9-8 8"/></svg><span class="color-chip">OLIV</span></div>
+                    <div class="item-meta"><div><p>BUMBAC ORGANIC</p><h3>Jachetă de zi</h3></div><span>289 lei</span></div>
+                    <button class="add" type="button" aria-label="Adaugă Jachetă de zi în coș">Adaugă în coș <span>+</span></button>
+                </article>
+                <article class="item col-md-4">
+                    <div class="item-image knit" role="img" aria-label="Ilustrație pulover brun"><span class="item-number">03</span><svg viewBox="0 0 240 220" aria-hidden="true"><path d="m77 42 30-14h26l30 14 39 28-25 37-20-15v107H83V92l-20 15-25-37 39-28Z"/><path class="garment-detail" d="M107 28c2 17 6 24 13 24s11-7 13-24m-50 64h44m-44 84h44m0-84h44m-44 84h44m-66-84v84m45-84v84m-22-84v84"/></svg><span class="color-chip">CASTANĂ</span></div>
+                    <div class="item-meta"><div><p>LÂNĂ MOALE</p><h3>Pulover lejer</h3></div><span>349 lei</span></div>
+                    <button class="add" type="button" aria-label="Adaugă Pulover lejer în coș">Adaugă în coș <span>+</span></button>
+                </article>
+            </div>
         </section>
 
-        <footer class="site-footer"><a class="brand footer-brand" href="#top"><span class="brand-mark">N</span>NORD<span class="brand-dot">.</span></a><p>Lucruri bune. Zile mai bune.</p><span>© NORD 2026</span></footer>
+        <section class="note" id="poveste"><p class="kicker">MAI PUȚIN, MAI BINE</p><p>O garderobă bună începe cu lucrurile pe care chiar le porți.</p><span>NORD — DIN 2026</span></section>
+        <footer class="footer"><a class="logo" href="#sus">NORD<span>.</span></a><p>Comod, simplu, în fiecare zi.</p><span>© 2026 NORD</span></footer>
     </main>
 </body>
 </html>

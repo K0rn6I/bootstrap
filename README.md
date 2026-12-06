@@ -1,12 +1,12 @@
-# Nord
+# NORD — Haine pentru fiecare zi
 
-O pagină simplă de prezentare a unei colecții de accesorii pentru birou și gaming.
+O pagină de catalog pentru haine de zi cu zi, realizată cu HTML, Bootstrap 5 și CSS personalizat.
 
 ## Pornire
 
-Deschide `index.html` în browser. Proiectul folosește HTML și CSS simplu, fără instalare, compilare sau biblioteci externe.
+Deschide `index.html` în browser. Bootstrap se încarcă din CDN; nu este nevoie de instalare sau compilare.
 
-## Structură
+## Fișiere
 
-- `index.html` — conținutul și structura paginii
-- `style.css` — tema întunecată, aspectul adaptiv și ilustrațiile CSS/SVG
+- `index.html` — structura paginii și componentele Bootstrap
+- `style.css` — tema NORD, ilustrațiile SVG și ajustările vizuale
